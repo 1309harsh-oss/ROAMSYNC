@@ -1,0 +1,6 @@
+{
+  "name": "RoamSync",
+  "description": "A high-visibility travel companion and safety advisor for Connaught Place and New Delhi, featuring real-time scam alerts, interactive local maps, and a Gemini-powered travel guide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

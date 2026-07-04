@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+@theme {
+  --color-surface: #f9f9f6;
+  --color-surface-dim: #dadad7;
+  --color-surface-bright: #f9f9f6;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f4f4f1;
+  --color-surface-container: #eeeeeb;
+  --color-surface-container-high: #e8e8e5;
+  --color-surface-container-highest: #e2e3e0;
+  --color-on-surface: #1a1c1b;
+  --color-on-surface-variant: #424940;
+  --color-inverse-surface: #2f312f;
+  --color-inverse-on-surface: #f1f1ee;
+  --color-outline: #72796f;
+  --color-outline-variant: #c2c9bd;
+  --color-surface-tint: #3f683e;
+  --color-primary: #1E4620; /* Deep Safari Green */
+  --color-on-primary: #ffffff;
+  --color-primary-container: #e2efe0;
+  --color-on-primary-container: #1e4620;
+  --color-inverse-primary: #a4d29f;
+  --color-secondary: #003ec6;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #0052fe; /* Electric Blue */
+  --color-on-secondary-container: #ffffff;
+  --color-tertiary: #590007;
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-container: #820010;
+  --color-on-tertiary-container: #ff857e;
+  --color-error: #ba1a1a;
+  --color-on-error: #ffffff;
+  --color-error-container: #ffdad6;
+  --color-on-error-container: #93000a;
+}
+
+/* Custom Micro-interactions */
+.shadow-soft {
+  box-shadow: 0 4px 14px rgba(30, 70, 32, 0.05);
+}
+
+.shadow-hover {
+  box-shadow: 0 10px 24px rgba(30, 70, 32, 0.08);
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.custom-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes scaleUp {
+  from {
+    transform: scale(0.95);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.animate-slide-in {
+  animation: slideIn 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-slide-up {
+  animation: slideUp 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-scale-up {
+  animation: scaleUp 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-fade-in {
+  animation: slideUp 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
